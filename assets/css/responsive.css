@@ -1,0 +1,602 @@
+/* ==================================================
+   RESPONSIVE - INVITACIÓN XV AÑOS THALIANA
+   ================================================== */
+
+   @media screen and (max-width: 768px) {
+
+    /* =============================================
+       CONFIGURACIÓN GENERAL
+       ============================================= */
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* =============================================
+       1. PORTADA
+       ============================================= */
+
+    .hero {
+        width: 100%;
+        min-height: 100svh;
+        height: 100svh;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .foto-principal {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+
+        /* Ajustamos la foto para celular */
+        object-position: 50% center;
+    }
+
+    .contenido {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 24px;
+
+        transform: translateY(-10px);
+    }
+
+    .subtitulo {
+        font-size: 17px;
+        letter-spacing: 5px;
+    }
+
+    .contenido h1 {
+        font-size: clamp(68px, 21vw, 95px);
+        line-height: 0.95;
+        margin-top: 12px;
+    }
+
+    .contenido h2 {
+        font-size: clamp(27px, 8vw, 38px);
+        letter-spacing: 3px;
+        line-height: 1.2;
+        margin-top: 15px;
+        margin-bottom: 0;
+    }
+
+    .fecha {
+        font-size: 18px;
+        margin-top: 30px;
+        margin-bottom: 0;
+    }
+
+    .frase {
+        width: 100%;
+        max-width: 360px;
+
+        font-size: 14px;
+        line-height: 1.7;
+
+        margin: 25px auto 0;
+    }
+
+    #abrir {
+        margin-top: 30px;
+        padding: 16px 38px;
+
+        font-size: 14px;
+        letter-spacing: 1.5px;
+
+        max-width: 90%;
+    }
+
+
+    /* =============================================
+       2. INVITACIÓN PRINCIPAL
+       ============================================= */
+
+    .invitacion {
+        min-height: auto;
+
+        padding:
+            70px
+            22px
+            80px;
+
+        background-position: center top;
+    }
+
+    .invitacion-contenido {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 45px;
+    }
+
+    .invitacion-texto {
+        width: 100%;
+        text-align: center;
+    }
+
+    .invitacion-texto .detalle {
+        font-size: 14px;
+        letter-spacing: 6px;
+        margin-bottom: 18px;
+    }
+
+    .invitacion-texto h2 {
+        font-size: clamp(65px, 20vw, 88px);
+
+        line-height: 1;
+
+        margin: 5px 0 15px;
+    }
+
+    .invitacion-texto h3 {
+        font-size: clamp(25px, 7vw, 32px);
+
+        line-height: 1.3;
+
+        letter-spacing: 3px;
+
+        margin: 0 0 25px;
+    }
+
+    .invitacion-texto .adorno {
+        font-size: 15px;
+        letter-spacing: 6px;
+
+        margin: 25px 0 35px;
+    }
+
+    .invitacion-texto .mensaje {
+        width: 100%;
+        max-width: 360px;
+
+        font-size: 15px;
+        line-height: 1.9;
+
+        margin: auto;
+    }
+
+
+    /* FECHA */
+
+    .fecha-evento {
+        margin-top: 40px;
+    }
+
+    .fecha-evento span {
+        font-size: 13px;
+        letter-spacing: 5px;
+    }
+
+    .fecha-evento strong {
+        font-size: 70px;
+        margin: 12px 0;
+    }
+
+    .fecha-evento h5 {
+        font-size: 18px;
+        letter-spacing: 5px;
+    }
+
+
+    /* FOTO DE THALIANA */
+
+    .foto-invitacion {
+        width: 100%;
+
+        display: flex;
+        justify-content: center;
+
+        margin: 0;
+    }
+
+    .foto-invitacion img {
+        width: min(100%, 330px);
+        height: auto;
+        aspect-ratio: 3 / 4;
+
+        object-fit: cover;
+        object-position: center top;
+
+        border-radius: 20px;
+    }
+
+
+    /* =============================================
+       3. CUENTA REGRESIVA
+       ============================================= */
+
+    .cuenta-regresiva {
+        min-height: auto;
+        padding: 75px 18px;
+    }
+
+    .contador-subtitulo {
+        font-size: 12px;
+        letter-spacing: 5px;
+        line-height: 1.7;
+    }
+
+    .contador-contenido h2 {
+        font-size: clamp(48px, 15vw, 65px);
+        line-height: 1.1;
+    }
+
+    .adorno-contador {
+        margin: 25px 0 40px;
+    }
+
+    .contador {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+
+        width: 100%;
+        max-width: 340px;
+
+        margin: auto;
+    }
+
+    .tiempo {
+        width: 100%;
+        min-height: 135px;
+
+        border-radius: 16px;
+    }
+
+    .tiempo span {
+        font-size: 52px;
+    }
+
+    .tiempo p {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .contador-frase {
+        max-width: 340px;
+
+        margin: 40px auto 0;
+
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    /* =============================================
+       4. UBICACIÓN - LA MONARCA
+       ============================================= */
+
+    .ubicacion-evento {
+        min-height: auto;
+
+        padding: 65px 18px;
+    }
+
+    .ubicacion-contenido {
+        width: 100%;
+
+        padding: 45px 18px;
+
+        border-radius: 22px;
+
+        overflow: hidden;
+    }
+
+    .ubicacion-subtitulo {
+        font-size: 15px;
+        letter-spacing: 6px;
+
+        margin-bottom: 15px;
+    }
+
+    /*
+       IMPORTANTE:
+       Esto corrige el font-size:120px
+       que actualmente tienes para móvil.
+    */
+
+    .ubicacion-contenido h2 {
+        font-family: "Great Vibes", cursive;
+
+        font-size: clamp(58px, 18vw, 82px);
+
+        font-weight: 400;
+        font-style: normal;
+
+        letter-spacing: 0;
+
+        line-height: 1.1;
+
+        width: 100%;
+        max-width: 100%;
+
+        margin: 10px auto 20px;
+
+        white-space: normal;
+        overflow-wrap: normal;
+
+        color: #ffffff;
+    }
+
+    .adorno-ubicacion {
+        margin: 25px 0 40px;
+    }
+
+
+    /* HORA + UBICACIÓN */
+
+    .datos-evento {
+        width: 100%;
+
+        flex-direction: column;
+
+        gap: 38px;
+
+        margin: 25px auto 40px;
+    }
+
+    .dato {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .icono-evento {
+        font-size: 36px;
+        margin-bottom: 15px;
+    }
+
+    .dato h3 {
+        font-size: 16px;
+        letter-spacing: 4px;
+    }
+
+    .dato p {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    .dato:first-child p {
+        font-size: 27px;
+    }
+
+    .separador-evento {
+        width: 100px;
+        height: 1px;
+
+        margin: 0 auto;
+
+        background:
+            linear-gradient(
+                90deg,
+                transparent,
+                #d4af37,
+                transparent
+            );
+    }
+
+    .boton-mapa {
+        padding: 15px 32px;
+
+        font-size: 12px;
+
+        max-width: 90%;
+    }
+
+    .ubicacion-frase {
+        max-width: 310px;
+
+        margin: 32px auto 0;
+
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+
+    /* =============================================
+       5. CÓDIGO DE VESTIMENTA
+       ============================================= */
+
+    .vestimenta {
+        min-height: auto;
+
+        padding: 65px 18px;
+    }
+
+    .vestimenta-contenido {
+        width: 100%;
+
+        padding: 45px 18px;
+
+        border-radius: 22px;
+    }
+
+    .vestimenta-subtitulo {
+        font-size: 12px;
+
+        letter-spacing: 5px;
+
+        line-height: 1.7;
+    }
+
+    .vestimenta-contenido h2 {
+        font-size: clamp(48px, 14vw, 65px);
+
+        line-height: 1.1;
+
+        margin: 15px 0;
+    }
+
+    .vestimenta-tarjeta {
+        width: 100%;
+
+        padding: 28px 15px;
+    }
+
+    .vestimenta-tarjeta h3 {
+        font-size: 28px;
+        letter-spacing: 6px;
+    }
+
+    .vestimenta-tarjeta p {
+        font-size: 15px;
+    }
+
+    .vestimenta-final {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+
+    /* =============================================
+       6. CONFIRMACIÓN
+       ============================================= */
+
+    .confirmacion {
+        min-height: auto;
+
+        padding: 65px 18px;
+    }
+
+    .confirmacion-contenido {
+        width: 100%;
+
+        padding: 48px 20px;
+
+        border-radius: 22px;
+    }
+
+    .confirmacion-subtitulo {
+        font-size: 11px;
+
+        letter-spacing: 3px;
+
+        line-height: 1.8;
+    }
+
+    .confirmacion-contenido h2 {
+        font-size: clamp(48px, 14vw, 65px);
+
+        line-height: 1.1;
+
+        margin: 15px 0;
+    }
+
+    .confirmacion-mensaje {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .boton-confirmar {
+        width: auto;
+        max-width: 100%;
+
+        padding: 16px 25px;
+
+        font-size: 12px;
+
+        letter-spacing: 1.5px;
+    }
+
+    .confirmacion-nota {
+        font-size: 16px;
+    }
+
+
+    /* =============================================
+       7. CIERRE
+       ============================================= */
+
+    .cierre {
+        min-height: 100svh;
+
+        padding: 70px 18px;
+    }
+
+    .cierre-contenido {
+        width: 100%;
+
+        padding: 40px 5px;
+    }
+
+    .cierre-pequeno {
+        font-size: 12px;
+
+        letter-spacing: 5px;
+
+        line-height: 1.7;
+    }
+
+    .cierre-contenido h2 {
+        font-size: clamp(38px, 11vw, 50px);
+
+        line-height: 1.2;
+    }
+
+    .cierre-contenido h3 {
+        font-size: clamp(75px, 22vw, 100px);
+    }
+
+    .cierre-apellido {
+        font-size: 13px;
+        letter-spacing: 4px;
+    }
+
+    .fecha-cierre {
+        font-size: 18px;
+        letter-spacing: 3px;
+    }
+
+    .mensaje-cierre {
+        max-width: 340px;
+
+        font-size: 14px;
+
+        line-height: 1.9;
+    }
+
+}
+
+
+/* ==================================================
+   CELULARES MUY PEQUEÑOS
+   ================================================== */
+
+@media screen and (max-width: 380px) {
+
+    .contenido h1 {
+        font-size: 68px;
+    }
+
+    .contenido h2 {
+        font-size: 26px;
+    }
+
+    .invitacion-texto h2 {
+        font-size: 65px;
+    }
+
+    .ubicacion-contenido h2 {
+        font-size: 58px;
+    }
+
+    .contador {
+        max-width: 310px;
+    }
+
+    .tiempo {
+        min-height: 125px;
+    }
+
+    .tiempo span {
+        font-size: 48px;
+    }
+
+}
