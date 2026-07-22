@@ -1,0 +1,1901 @@
+/* ===========================
+   CONFIGURACIÓN GENERAL
+=========================== */
+
+:root{
+
+    --negro:#0F0F10;
+
+    --dorado:#D4AF37;
+
+    --dorado-claro:#E8C96B;
+
+    --blanco:#FFFFFF;
+
+    --gris:#F5F5F5;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+    background:#0d0d0d;
+
+}
+
+body{
+
+    margin:0;
+
+    padding:0;
+
+    background:#0d0d0d;
+
+    color:white;
+
+    overflow-x:hidden;
+
+    font-family:'Poppins',sans-serif;
+
+}
+/* ===========================
+   PORTADA
+=========================== */
+
+.hero{
+
+    position:relative;
+
+    width:100%;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.foto-principal{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    object-position:50% 20%;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+
+        rgba(0,0,0,.55),
+
+        rgba(0,0,0,.35),
+
+        rgba(0,0,0,.75)
+
+    );
+
+}
+
+/* Fondo oscuro */
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        rgba(0,0,0,.60),
+        rgba(0,0,0,.45),
+        rgba(0,0,0,.75)
+    );
+
+}
+
+/* Contenido */
+
+.contenido{
+
+    position:relative;
+
+    z-index:10;
+
+    text-align:center;
+
+    color:white;
+
+    animation:aparecer 2s;
+    transform: translateY(-40px);
+
+}
+
+.subtitulo{
+
+    font-family:'Cormorant Garamond',serif;
+
+    color:#d4af37;
+
+    letter-spacing:6px;
+
+    font-size:28px;
+
+    text-transform:uppercase;
+
+}
+
+h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:95px;
+
+    color:white;
+
+    margin-top:15px;
+
+    font-weight:400;
+
+}
+
+h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:42px;
+
+    letter-spacing:4px;
+
+    margin-top:-10px;
+
+}
+
+.fecha{
+
+    margin-top:30px;
+
+    font-size:24px;
+
+}
+
+.frase{
+
+    font-size:18px;
+
+    max-width:520px;
+
+    margin:auto;
+
+    margin-top:30px;
+
+    line-height:1.9;
+
+}
+
+button{
+    position:relative;
+    overflow:hidden;
+
+    margin-top:45px;
+    padding:18px 55px;
+
+    border:1px solid rgba(255,255,255,.5);
+    border-radius:50px;
+
+    background:linear-gradient(
+        135deg,
+        #c99b20,
+        #f0c93d,
+        #d4af37
+    );
+
+    color:#080808;
+
+    font-family:"Montserrat", sans-serif;
+    font-size:15px;
+    font-weight:600;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 8px 25px rgba(212,175,55,.25),
+        0 0 0 0 rgba(212,175,55,.35);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+
+    animation:latidoBoton 2.5s infinite;
+}
+
+button::before{
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:-120%;
+
+    width:70%;
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.65),
+        transparent
+    );
+
+    transform:skewX(-20deg);
+
+    animation:brilloBoton 3.5s infinite;
+}
+
+@keyframes brilloBoton{
+
+    0%{
+        left:-120%;
+    }
+
+    35%{
+        left:150%;
+    }
+
+    100%{
+        left:150%;
+    }
+
+}
+
+@keyframes latidoBoton{
+
+    0%, 100%{
+        transform:scale(1);
+
+        box-shadow:
+            0 8px 25px rgba(212,175,55,.25),
+            0 0 0 0 rgba(212,175,55,.30);
+    }
+
+    50%{
+        transform:scale(1.035);
+
+        box-shadow:
+            0 10px 30px rgba(212,175,55,.40),
+            0 0 0 8px rgba(212,175,55,0);
+    }
+
+}
+
+button:hover{
+
+    transform:translateY(-4px) scale(1.04);
+
+    box-shadow:
+        0 15px 35px rgba(212,175,55,.45),
+        0 0 25px rgba(212,175,55,.20);
+
+    animation-play-state:paused;
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 0 25px rgba(212,175,55,.8);
+
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 0 25px #d4af37;
+
+}
+
+@keyframes aparecer{
+
+    0%{
+    
+    opacity:0;
+    
+    transform:translateY(80px);
+    
+    }
+    
+    100%{
+    
+    opacity:1;
+    
+    transform:translateY(0);
+    
+    }
+    
+    }
+
+    h1{
+
+        margin-bottom:10px;
+        
+        }
+        
+        h2{
+        
+        margin-bottom:25px;
+        
+        }
+        
+        .fecha{
+        
+        margin-bottom:30px;
+        
+        }
+/* Zoom de la fotografía */
+
+.hero.zoom .foto-principal{
+
+    transform:scale(1.12);
+
+}
+
+/* Animación suave */
+
+.foto-principal{
+
+    transition:transform 6s ease;
+
+}
+
+/* Ocultar contenido */
+
+.ocultar{
+
+    opacity:0;
+
+    transform:translateY(-50px);
+
+    transition:1s;
+
+}
+
+/*=================================
+INVITACIÓN
+=================================*/
+
+.invitacion{
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            rgba(212, 175, 55, 0.12) 0%,
+            rgba(212, 175, 55, 0.04) 25%,
+            transparent 50%
+        ),
+        linear-gradient(
+            135deg,
+            #080808 0%,
+            #11100d 50%,
+            #080808 100%
+        );
+
+    min-height: 100vh;
+    width: 100%;
+    padding: 70px 7%;
+}
+
+.contenedor{
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+    text-align:center;
+}
+
+.detalle{
+
+    color:#d4af37;
+
+    letter-spacing:8px;
+
+    font-size:18px;
+
+    margin-bottom:20px;
+
+}
+
+.invitacion h2{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:80px;
+
+    font-weight:400;
+
+}
+
+.invitacion h3{
+
+    font-size:42px;
+
+    letter-spacing:4px;
+
+    margin-top:-10px;
+
+    margin-bottom:40px;
+
+}
+
+.linea{
+
+    width:120px;
+
+    height:2px;
+
+    background:#d4af37;
+
+    margin:40px auto;
+
+}
+
+.mensaje{
+    max-width: 600px;
+    margin: 35px auto 0;
+    line-height: 1.8;
+}
+
+.invitacion h4{
+
+    margin-top:50px;
+
+    color:#d4af37;
+
+    font-size:28px;
+
+}
+
+/*=========================
+FOTO
+=========================*/
+
+.foto-invitacion{
+    display:flex;
+    justify-content:center;
+    margin-bottom:50px;
+}
+
+.foto-invitacion img{
+    width:100%;
+    max-width:380px;
+    height:480px;
+
+    object-fit:cover;
+    object-position:center top;
+
+    border-radius:25px;
+    border:2px solid #d4af37;
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.45),
+        0 0 40px rgba(212,175,55,.10);
+
+    transition:.5s;
+}
+
+.foto-invitacion img:hover{
+    transform:scale(1.03);
+}
+
+.adorno{
+
+    color:#d4af37;
+
+    font-size:24px;
+
+    letter-spacing:15px;
+
+    margin:35px 0;
+
+}
+
+.fecha{
+    margin-top: 45px;
+}
+
+.fecha span{
+
+    color:#d4af37;
+
+    letter-spacing:4px;
+
+    font-size:18px;
+
+}
+
+.fecha h1{
+
+    font-size:95px;
+
+    color:white;
+
+    line-height:1;
+
+    margin:10px 0;
+
+}
+
+.fecha h5{
+
+    color:#d4af37;
+
+    letter-spacing:6px;
+
+    font-size:26px;
+
+    margin-bottom:10px;
+
+}
+
+/* =========================================
+   DISEÑO DEFINITIVO - SECCIÓN INVITACIÓN
+========================================= */
+
+.invitacion{
+    min-height:100vh;
+    width:100%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:80px 7%;
+
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.25),
+            rgba(0,0,0,0.25)
+        ),
+        url("../img/fondo-invitacion.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+
+/* CONTENEDOR DE LAS DOS COLUMNAS */
+
+.invitacion-contenido{
+    width:100%;
+    max-width:1200px;
+
+    display:grid;
+    grid-template-columns:1.2fr .8fr;
+
+    align-items:center;
+
+    gap:90px;
+
+    margin:auto;
+}
+
+
+/* COLUMNA DE TEXTO */
+
+.invitacion-texto{
+    text-align:center;
+    width:100%;
+}
+
+.invitacion-texto .detalle{
+    margin-bottom:15px;
+}
+
+.invitacion-texto h2{
+    font-family:"Great Vibes",cursive;
+
+    font-size:80px;
+    font-weight:400;
+
+    line-height:1;
+
+    margin:10px 0;
+}
+
+.invitacion-texto h3{
+    font-size:32px;
+
+    letter-spacing:4px;
+
+    margin:10px 0 25px;
+}
+
+
+/* ADORNO */
+
+.invitacion-texto .adorno{
+    color:#d4af37;
+
+    font-size:18px;
+
+    margin:25px 0;
+
+    letter-spacing:8px;
+}
+
+
+/* MENSAJE */
+
+.invitacion-texto .mensaje{
+    max-width:600px;
+
+    margin:0 auto;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+    color:#f1f1f1;
+}
+
+
+/* FECHA */
+
+.fecha-evento{
+    margin-top:35px;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+}
+
+.fecha-evento span{
+    color:#d4af37;
+
+    font-size:15px;
+
+    letter-spacing:5px;
+}
+
+.fecha-evento strong{
+    font-family:"Great Vibes",cursive;
+
+    color:white;
+
+    font-size:72px;
+
+    font-weight:400;
+
+    line-height:1;
+
+    margin:8px 0;
+}
+
+.fecha-evento h5{
+    color:#d4af37;
+
+    font-size:20px;
+
+    letter-spacing:6px;
+
+    margin:5px 0 10px;
+}
+
+
+/* FOTO */
+
+.foto-invitacion{
+    position:relative;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:0;
+}
+
+.foto-invitacion img{
+    position:relative;
+
+    width:100%;
+
+    max-width:380px;
+
+    height:520px;
+
+    object-fit:cover;
+
+    object-position:center top;
+
+    border-radius:24px;
+
+    border:2px solid #d4af37;
+
+    box-shadow:
+        0 30px 70px rgba(0,0,0,.65),
+        0 0 60px rgba(212,175,55,.10);
+}
+
+/* =========================================
+   FONDO DEFINITIVO DE LA INVITACIÓN
+========================================= */
+
+.invitacion{
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.18),
+            rgba(0, 0, 0, 0.18)
+        ),
+        url("../img/fondo-invitacion.png");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+}
+
+/* =========================================
+   CUENTA REGRESIVA
+========================================= */
+
+.cuenta-regresiva{
+    min-height:70vh;
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:90px 7%;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.28),
+            rgba(0,0,0,.28)
+        ),
+        url("../img/fondo-invitacion.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+}
+
+.contador-contenido{
+    width:100%;
+    max-width:1000px;
+    text-align:center;
+}
+
+.contador-subtitulo{
+    color:#d4af37;
+    letter-spacing:7px;
+    font-size:15px;
+    margin-bottom:15px;
+}
+
+.contador-contenido h2{
+    font-family:"Great Vibes", cursive;
+    font-size:65px;
+    font-weight:400;
+    margin:0;
+}
+
+.adorno-contador{
+    color:#d4af37;
+    margin:25px 0 45px;
+    letter-spacing:8px;
+}
+
+.contador{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.tiempo{
+    width:170px;
+    min-height:170px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(0,0,0,.55);
+
+    border:1px solid rgba(212,175,55,.8);
+    border-radius:18px;
+
+    backdrop-filter:blur(5px);
+
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+}
+
+.tiempo span{
+    font-family:"Great Vibes", cursive;
+    font-size:65px;
+    line-height:1;
+    color:white;
+}
+
+.tiempo p{
+    color:#d4af37;
+    font-size:12px;
+    letter-spacing:3px;
+    margin-top:15px;
+}
+
+.contador-frase{
+    margin-top:45px;
+    font-size:17px;
+    font-style:italic;
+    color:#eee;
+}
+
+
+/* CELULARES */
+
+@media(max-width:600px){
+
+    .cuenta-regresiva{
+        padding:70px 20px;
+    }
+
+    .contador-contenido h2{
+        font-size:48px;
+    }
+
+    .contador{
+        gap:12px;
+    }
+
+    .tiempo{
+        width:135px;
+        min-height:135px;
+    }
+
+    .tiempo span{
+        font-size:52px;
+    }
+
+}
+
+/* =========================================
+   UBICACIÓN DEL EVENTO
+========================================= */
+
+.ubicacion-evento{
+
+    min-height:85vh;
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:90px 7%;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.30),
+            rgba(0,0,0,.30)
+        ),
+        url("../img/fondo-invitacion.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+}
+
+.ubicacion-contenido{
+
+    width:100%;
+    max-width:850px;
+
+    text-align:center;
+
+    padding:60px 40px;
+
+    background:rgba(0,0,0,.45);
+
+    border:1px solid rgba(212,175,55,.55);
+
+    border-radius:25px;
+
+    backdrop-filter:blur(5px);
+
+    box-shadow:
+        0 30px 70px rgba(0,0,0,.45);
+
+}
+
+.ubicacion-subtitulo{
+    color:#d4af37;
+
+    font-family:"Cormorant Garamond", serif;
+
+    font-size:24px;
+    font-weight:500;
+
+    letter-spacing:9px;
+
+    text-transform:uppercase;
+
+    margin-bottom:12px;
+}   
+
+.ubicacion-contenido h2{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:75px;
+
+    font-weight:400;
+
+    margin:10px 0;
+
+}
+
+.adorno-ubicacion{
+
+    color:#d4af37;
+
+    letter-spacing:8px;
+
+    margin:25px 0 40px;
+
+}
+
+
+/* DATOS */
+
+.datos-evento{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:55px;
+
+    margin:30px auto 45px;
+
+}
+
+.dato{
+
+    width:260px;
+
+}
+
+/* Iconos de hora y ubicación */
+.icono-evento{
+    display:block;
+    color:#d4af37;
+
+    font-size:44px;
+
+    margin-bottom:18px;
+}
+
+.dato h3{
+    color:#d4af37;
+
+    font-size:18px;
+    font-weight:600;
+
+    letter-spacing:5px;
+
+    text-transform:uppercase;
+
+    margin-bottom:16px;
+}
+
+.dato p{
+    color:#ffffff;
+
+    font-size:20px;
+    font-weight:400;
+
+    line-height:1.7;
+}
+
+.separador-evento{
+
+    width:1px;
+
+    height:100px;
+
+    background:linear-gradient(
+        transparent,
+        #d4af37,
+        transparent
+    );
+
+}
+
+
+/* BOTÓN MAPA */
+
+.boton-mapa{
+
+    display:inline-block;
+
+    margin-top:10px;
+
+    padding:16px 38px;
+
+    background:#d4af37;
+
+    color:#080808;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    font-size:13px;
+
+    letter-spacing:2px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+    box-shadow:
+        0 10px 30px rgba(212,175,55,.18);
+
+}
+
+.boton-mapa:hover{
+
+    transform:translateY(-3px);
+
+    background:#e4c24a;
+
+    box-shadow:
+        0 15px 35px rgba(212,175,55,.30);
+
+}
+
+.ubicacion-frase{
+
+    margin-top:35px;
+
+    color:#ddd;
+
+    font-size:15px;
+
+    font-style:italic;
+
+}
+
+
+/* CELULAR */
+
+@media(max-width:600px){
+
+    .ubicacion-evento{
+
+        padding:60px 20px;
+
+    }
+
+    .ubicacion-contenido{
+
+        padding:45px 20px;
+
+    }
+
+    .ubicacion-contenido h2{
+        font-family:"Cormorant Garamond", serif;
+    
+        font-size:120px;
+        font-weight:500;
+        font-style:italic;
+    
+        letter-spacing:2px;
+    
+        margin:10px 0 20px;
+    
+        color:#ffffff;
+    }
+
+    .datos-evento{
+
+        flex-direction:column;
+
+        gap:55px;
+
+    }
+
+    .separador-evento{
+
+        width:100px;
+
+        height:1px;
+
+        background:linear-gradient(
+            90deg,
+            transparent,
+            #d4af37,
+            transparent
+        );
+
+    }
+
+}
+
+.dato:first-child p{
+    font-family:"Cormorant Garamond", serif;
+
+    font-size:30px;
+    font-weight:500;
+
+    letter-spacing:1px;
+}
+.dato h3::after{
+    content:"";
+
+    display:block;
+
+    width:70px;
+    height:1px;
+
+    margin:14px auto 18px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #d4af37,
+        transparent
+    );
+}
+
+/* =========================================
+   CÓDIGO DE VESTIMENTA
+========================================= */
+
+.vestimenta{
+
+    min-height:75vh;
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:80px 7%;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.25),
+            rgba(0,0,0,.25)
+        ),
+        url("../img/fondo-invitacion.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+}
+
+.vestimenta-contenido{
+
+    width:100%;
+    max-width:850px;
+
+    text-align:center;
+
+    padding:60px 40px;
+
+    background:rgba(0,0,0,.45);
+
+    border:1px solid rgba(212,175,55,.55);
+
+    border-radius:25px;
+
+    backdrop-filter:blur(5px);
+
+    box-shadow:0 30px 70px rgba(0,0,0,.45);
+}
+
+
+/* TEXTO SUPERIOR */
+
+.vestimenta-subtitulo{
+
+    color:#d4af37;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:17px;
+
+    letter-spacing:7px;
+
+    margin-bottom:15px;
+}
+
+
+/* TÍTULO */
+
+.vestimenta-contenido h2{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:70px;
+
+    font-weight:400;
+
+    margin:5px 0;
+}
+
+
+/* ESTRELLAS */
+
+.adorno-vestimenta{
+
+    color:#d4af37;
+
+    letter-spacing:8px;
+
+    margin:20px 0 35px;
+}
+
+
+/* TARJETA CENTRAL */
+
+.vestimenta-tarjeta{
+
+    max-width:430px;
+
+    margin:auto;
+
+    padding:30px 40px;
+
+    border-top:1px solid rgba(212,175,55,.45);
+
+    border-bottom:1px solid rgba(212,175,55,.45);
+}
+
+
+/* ICONO */
+
+.icono-vestimenta{
+
+    color:#d4af37;
+
+    font-size:40px;
+
+    margin-bottom:10px;
+}
+
+
+/* FORMAL */
+
+.vestimenta-tarjeta h3{
+
+    color:#d4af37;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:35px;
+
+    letter-spacing:8px;
+
+    font-weight:600;
+
+    margin:5px 0;
+}
+
+
+.linea-vestimenta{
+
+    width:70px;
+    height:1px;
+
+    margin:18px auto;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #d4af37,
+        transparent
+    );
+}
+
+
+.vestimenta-tarjeta p{
+
+    color:#f1f1f1;
+
+    font-size:17px;
+
+    line-height:1.8;
+}
+
+
+/* FRASE FINAL */
+
+.vestimenta-final{
+
+    margin-top:30px;
+
+    color:#ddd;
+
+    font-size:15px;
+
+    font-style:italic;
+}
+
+
+/* CELULAR */
+
+@media(max-width:600px){
+
+    .vestimenta{
+
+        padding:60px 20px;
+
+    }
+
+    .vestimenta-contenido{
+
+        padding:45px 20px;
+
+    }
+
+    .vestimenta-contenido h2{
+
+        font-size:52px;
+
+    }
+
+    .vestimenta-tarjeta h3{
+
+        font-size:28px;
+
+        letter-spacing:6px;
+
+    }
+
+}
+
+/* =========================================
+   CONFIRMACIÓN DE ASISTENCIA
+========================================= */
+
+.confirmacion{
+
+    min-height:75vh;
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:80px 7%;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.30),
+            rgba(0,0,0,.30)
+        ),
+        url("../img/fondo-invitacion.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+}
+
+
+.confirmacion-contenido{
+
+    width:100%;
+    max-width:850px;
+
+    text-align:center;
+
+    padding:65px 50px;
+
+    background:rgba(0,0,0,.48);
+
+    border:1px solid rgba(212,175,55,.55);
+
+    border-radius:25px;
+
+    backdrop-filter:blur(5px);
+
+    box-shadow:0 30px 70px rgba(0,0,0,.45);
+}
+
+
+/* TEXTO SUPERIOR */
+
+.confirmacion-subtitulo{
+
+    color:#d4af37;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:15px;
+
+    letter-spacing:6px;
+
+    margin-bottom:15px;
+}
+
+
+/* TÍTULO */
+
+.confirmacion-contenido h2{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:72px;
+
+    font-weight:400;
+
+    line-height:1.1;
+
+    margin:10px 0;
+}
+
+
+/* ADORNO */
+
+.adorno-confirmacion{
+
+    color:#d4af37;
+
+    font-size:18px;
+
+    letter-spacing:8px;
+
+    margin:25px 0 35px;
+}
+
+
+/* MENSAJE */
+
+.confirmacion-mensaje{
+
+    max-width:600px;
+
+    margin:0 auto;
+
+    color:#f1f1f1;
+
+    font-size:17px;
+
+    line-height:1.9;
+}
+
+
+/* BOTÓN */
+
+.boton-confirmar{
+
+    display:inline-block;
+
+    margin-top:40px;
+
+    padding:17px 42px;
+
+    background:linear-gradient(
+        135deg,
+        #c99b20,
+        #e5bd38,
+        #d4af37
+    );
+
+    color:#080808;
+
+    text-decoration:none;
+
+    font-family:"Montserrat", sans-serif;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    border:1px solid #f0cf58;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:
+        0 10px 30px rgba(212,175,55,.20);
+}
+
+
+.boton-confirmar:hover{
+
+    transform:translateY(-3px) scale(1.03);
+
+    box-shadow:
+        0 15px 35px rgba(212,175,55,.40);
+}
+
+
+/* FRASE INFERIOR */
+
+.confirmacion-nota{
+
+    margin-top:30px;
+
+    color:#d4af37;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:18px;
+
+    font-style:italic;
+}
+
+
+/* CELULAR */
+
+@media(max-width:600px){
+
+    .confirmacion{
+
+        padding:60px 20px;
+
+    }
+
+    .confirmacion-contenido{
+
+        padding:50px 22px;
+
+    }
+
+    .confirmacion-contenido h2{
+
+        font-size:52px;
+
+    }
+
+    .confirmacion-subtitulo{
+
+        font-size:12px;
+
+        letter-spacing:4px;
+
+        line-height:1.8;
+
+    }
+
+    .confirmacion-mensaje{
+
+        font-size:15px;
+
+    }
+
+}
+
+/* =========================================
+   CIERRE DE LA INVITACIÓN
+========================================= */
+
+.cierre{
+
+    min-height:85vh;
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:90px 7%;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.20),
+            rgba(0,0,0,.35)
+        ),
+        url("../img/fondo-invitacion.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+}
+
+
+.cierre-contenido{
+
+    width:100%;
+    max-width:800px;
+
+    text-align:center;
+
+    padding:70px 40px;
+}
+
+
+.adorno-cierre{
+
+    color:#d4af37;
+
+    font-size:30px;
+
+    margin-bottom:25px;
+}
+
+
+.cierre-pequeno{
+
+    color:#d4af37;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:17px;
+
+    letter-spacing:8px;
+
+    margin-bottom:15px;
+}
+
+
+/* PARTE DE MI HISTORIA */
+
+.cierre-contenido h2{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:52px;
+
+    font-weight:400;
+
+    font-style:italic;
+
+    margin:0;
+}
+
+
+.linea-cierre{
+
+    width:100px;
+    height:1px;
+
+    margin:30px auto;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #d4af37,
+        transparent
+    );
+}
+
+
+/* THALIANA */
+
+.cierre-contenido h3{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:100px;
+
+    font-weight:400;
+
+    line-height:1;
+
+    margin:10px 0 0;
+
+    color:white;
+}
+
+
+.cierre-apellido{
+
+    color:#d4af37;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:18px;
+
+    letter-spacing:7px;
+
+    margin-top:10px;
+}
+
+
+/* FECHA */
+
+.fecha-cierre{
+
+    margin:35px auto;
+
+    color:white;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:25px;
+
+    letter-spacing:5px;
+}
+
+
+/* MENSAJE */
+
+.mensaje-cierre{
+
+    max-width:570px;
+
+    margin:0 auto;
+
+    color:#eee;
+
+    font-size:16px;
+
+    line-height:1.9;
+
+    font-style:italic;
+}
+
+
+.adorno-final{
+
+    color:#d4af37;
+
+    letter-spacing:10px;
+
+    margin-top:40px;
+
+    font-size:16px;
+}
+
+
+/* CELULAR */
+
+@media(max-width:600px){
+
+    .cierre{
+
+        min-height:100vh;
+
+        padding:60px 20px;
+
+    }
+
+    .cierre-contenido{
+
+        padding:50px 10px;
+
+    }
+
+    .cierre-contenido h2{
+
+        font-size:40px;
+
+    }
+
+    .cierre-contenido h3{
+
+        font-size:78px;
+
+    }
+
+    .cierre-pequeno{
+
+        font-size:13px;
+
+        letter-spacing:5px;
+
+    }
+
+    .cierre-apellido{
+
+        font-size:14px;
+
+        letter-spacing:5px;
+
+    }
+
+    .fecha-cierre{
+
+        font-size:20px;
+
+        letter-spacing:3px;
+
+    }
+
+}
+
+/* =========================================
+   EFECTO AL ABRIR LA INVITACIÓN
+========================================= */
+
+/* Transición de salida de la portada */
+.hero{
+    transition:
+        opacity 1s ease,
+        transform 1.2s ease,
+        filter 1s ease;
+}
+
+/* Se activa cuando damos clic en Abrir Invitación */
+.hero.abriendo{
+    opacity:0;
+    transform:scale(1.05);
+    filter:blur(4px);
+}
+
+/* Animación de entrada de la invitación */
+.invitacion{
+    opacity:1;
+    transition:
+        opacity 1.2s ease,
+        transform 1.2s ease;
+}
+
+.invitacion.entrada-elegante{
+    animation:entradaInvitacion 1.4s ease forwards;
+}
+
+@keyframes entradaInvitacion{
+
+    0%{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    100%{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
