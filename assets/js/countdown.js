@@ -1,4 +1,4 @@
-const fechaEvento = new Date("September 12, 2026 19:00:00").getTime();
+const fechaEvento = new Date("2026-09-12T19:00:00-05:00").getTime();
 
 function actualizarContador(){
 

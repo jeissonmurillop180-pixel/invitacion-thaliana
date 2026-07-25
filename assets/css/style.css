@@ -1899,3 +1899,314 @@ FOTO
     }
 
 }
+/* =========================================
+   GALERÍA - MOMENTOS ESPECIALES
+========================================= */
+
+.galeria {
+    min-height: 100vh;
+    padding: 100px 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("../img/fondo-invitacion.png");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: white;
+    overflow: hidden;
+}
+
+.galeria-contenido {
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
+}
+
+/* TEXTO SUPERIOR */
+
+.galeria-subtitulo {
+    color: #e1b92f;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    letter-spacing: 8px;
+    margin-bottom: 10px;
+}
+
+.galeria-contenido > h2 {
+    font-family: "Great Vibes", cursive;
+    font-size: clamp(55px, 6vw, 85px);
+    font-weight: 400;
+    color: white;
+    margin: 5px 0 15px;
+}
+
+.adorno-galeria {
+    color: #e1b92f;
+    font-size: 18px;
+    margin-bottom: 55px;
+}
+
+/* =========================================
+   COMPOSICIÓN DE FOTOS
+========================================= */
+
+.galeria-grid {
+    width: 100%;
+    max-width: 1050px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 0.85fr 1.35fr;
+    gap: 22px;
+
+    align-items: stretch;
+}
+
+/* COLUMNA DERECHA */
+
+.galeria-derecha {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 22px;
+}
+
+/* TODAS LAS FOTOS */
+
+.foto-galeria {
+    position: relative;
+    overflow: hidden;
+
+    border: 1px solid rgba(225, 185, 47, 0.9);
+    border-radius: 22px;
+
+    background: #080808;
+
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.55),
+        0 0 25px rgba(225, 185, 47, 0.08);
+}
+
+/* brillo sutil */
+
+.foto-galeria::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.08),
+        transparent 35%,
+        transparent 70%,
+        rgba(225, 185, 47, 0.08)
+    );
+
+    pointer-events: none;
+}
+
+/* ========================================
+   NUEVA DISTRIBUCIÓN GALERÍA - 5 FOTOS
+======================================== */
+
+.galeria-principal {
+    width: min(100%, 900px);
+    margin: 45px auto 0;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+
+/* FOTOS PRINCIPALES */
+
+.foto-principal-galeria {
+    width: 100%;
+    height: 430px;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    border: 1px solid rgba(218, 178, 46, 0.85);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+.foto-principal-galeria img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition:
+        transform 0.8s ease,
+        filter 0.8s ease;
+}
+
+
+/* SEGUNDA FILA */
+
+.galeria-secundaria {
+    width: min(100%, 900px);
+
+    margin: 22px auto 0;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+
+/* FOTOS SECUNDARIAS */
+
+.foto-secundaria-galeria {
+    width: 100%;
+
+    height: 260px;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    border: 1px solid rgba(218, 178, 46, 0.85);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+.foto-secundaria-galeria img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition:
+        transform 0.8s ease,
+        filter 0.8s ease;
+}
+
+
+/* EFECTO ELEGANTE AL PASAR EL MOUSE */
+
+.foto-principal-galeria:hover img,
+.foto-secundaria-galeria:hover img {
+
+    transform: scale(1.045);
+
+    filter: brightness(1.05);
+}
+
+
+/* FRASE FINAL */
+
+.galeria-frase {
+    margin-top: 45px;
+}
+
+/* =========================================
+   CONTROL DE MÚSICA
+========================================= */
+
+.control-musica {
+
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    width: 52px;
+    height: 52px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(225, 185, 47, 0.9);
+
+    background:
+        rgba(8, 8, 8, 0.88);
+
+    color: #e1b92f;
+
+    font-size: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    z-index: 9999;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: scale(0.8);
+
+    box-shadow:
+        0 5px 25px rgba(0, 0, 0, 0.45),
+        0 0 18px rgba(225, 185, 47, 0.15);
+
+    transition:
+        opacity 0.5s ease,
+        transform 0.5s ease,
+        border-color 0.3s ease;
+}
+
+
+/* Aparece después de abrir la invitación */
+
+.control-musica.visible {
+
+    opacity: 1;
+    visibility: visible;
+
+    transform: scale(1);
+}
+
+
+/* Cuando la música está sonando */
+
+.control-musica.reproduciendo {
+
+    animation:
+        pulsoMusica 2.5s ease-in-out infinite;
+}
+
+
+@keyframes pulsoMusica {
+
+    0%,
+    100% {
+
+        box-shadow:
+            0 5px 25px rgba(0, 0, 0, 0.45),
+            0 0 10px rgba(225, 185, 47, 0.15);
+
+    }
+
+    50% {
+
+        box-shadow:
+            0 5px 25px rgba(0, 0, 0, 0.45),
+            0 0 25px rgba(225, 185, 47, 0.45);
+
+    }
+
+}

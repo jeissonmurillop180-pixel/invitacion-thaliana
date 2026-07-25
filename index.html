@@ -9,6 +9,33 @@
 
     <title>Mis XV Años | Thaliana Amado Santoyo</title>
 
+    <!-- =====================================
+     VISTA PREVIA AL COMPARTIR
+===================================== -->
+
+    <meta name="description"
+    content="Mis XV Años de Thaliana Amado Santoyo | 12 de septiembre de 2026. Te espero para compartir una noche inolvidable.">
+
+    <meta property="og:type" content="website">
+
+    <meta property="og:title"
+    content="Mis XV Años ✨ Thaliana">
+
+    <meta property="og:description"
+    content="12 de septiembre de 2026 ✨ Te invito a compartir conmigo una noche inolvidable.">
+
+    <meta property="og:image"
+    content="https://jeissonmurillop180-pixel.github.io/invitacion-thaliana/assets/img/portada.jpg">
+
+    <meta property="og:url"
+    content="https://jeissonmurillop180-pixel.github.io/invitacion-thaliana/">
+
+    <meta property="og:image:alt"
+    content="Invitación XV años de Thaliana">
+
+    <meta name="twitter:card"
+    content="summary_large_image">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>    
     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
@@ -21,61 +48,62 @@
 </head>
 <body>
 
+    <!-- =====================================
+         PORTADA
+    ====================================== -->
+
     <section class="hero">
 
-        <section class="hero">
+        <img
+            src="assets/img/portada.jpg"
+            class="foto-principal"
+            alt="Thaliana"
+        >
 
-            <img src="assets/img/portada.jpg"
-                 class="foto-principal"
-                 alt="Thaliana">
-        
-            <div class="overlay"></div>
-        
-            <div class="contenido">
-        
-                <p class="subtitulo">
-                    MIS XV AÑOS
-                </p>
-        
-                <h1>
-                    Thaliana
-                </h1>
-        
-                <h2>
-                    Amado Santoyo
-                </h2>
-        
-                <p class="fecha">
-                    12 de Septiembre
-                </p>
-        
-                <p class="frase">
-        
-                    "Hay momentos que solo se viven una vez,
-                    gracias por acompañarme a celebrar este día tan especial."
-        
-                </p>
-        
-                <button id="abrir">
-        
-                    Abrir Invitación
-        
-                </button>
-        
-            </div>
-        
-        </section>
-        
+        <div class="overlay"></div>
+
+        <div class="contenido">
+
+            <p class="subtitulo">
+                MIS XV AÑOS
+            </p>
+
+            <h1>
+                Thaliana
+            </h1>
+
+            <h2>
+                Amado Santoyo
+            </h2>
+
+            <p class="fecha">
+                12 de Septiembre
+            </p>
+
+            <p class="frase">
+                "Hay momentos que solo se viven una vez,
+                gracias por acompañarme a celebrar este día tan especial."
+            </p>
+
+            <button id="abrir">
+                Abrir Invitación
+            </button>
+
         </div>
 
     </section>
+
+
+    <!-- =====================================
+         INVITACIÓN
+    ====================================== -->
 
     <section class="invitacion oculto" id="invitacion">
 
         <div class="invitacion-contenido">
     
             <!-- COLUMNA IZQUIERDA -->
-            <div class="invitacion-texto">
+            <div class="invitacion-texto animar-izquierda">
     
                 <p class="detalle">MIS XV AÑOS</p>
     
@@ -106,7 +134,7 @@
     
     
             <!-- COLUMNA DERECHA -->
-            <div class="foto-invitacion">
+            <div class="foto-invitacion animar-derecha">
     
                 <img
                     src="assets/img/thaliana2.jpg"
@@ -121,39 +149,45 @@
 
     <section class="cuenta-regresiva">
 
-        <div class="contador-contenido">
+        <div class="contador-contenido">    
     
-            <p class="contador-subtitulo">CADA VEZ FALTA MENOS</p>
-    
-            <h2>Para celebrar mis XV</h2>
-    
-            <div class="adorno-contador">✦ &nbsp; ✦ &nbsp; ✦</div>
+            <p class="contador-subtitulo escalonado delay-1">
+                CADA VEZ FALTA MENOS
+            </p>
+            
+            <h2 class="escalonado delay-2">
+                Para celebrar mis XV
+            </h2>
+            
+            <div class="adorno-contador escalonado delay-3">
+                ✦ &nbsp; ✦ &nbsp; ✦
+            </div>
     
             <div class="contador">
-    
-                <div class="tiempo">
+
+                <div class="tiempo escalonado delay-2">
                     <span id="dias">00</span>
                     <p>DÍAS</p>
                 </div>
-    
-                <div class="tiempo">
+            
+                <div class="tiempo escalonado delay-3">
                     <span id="horas">00</span>
                     <p>HORAS</p>
                 </div>
-    
-                <div class="tiempo">
+            
+                <div class="tiempo escalonado delay-4">
                     <span id="minutos">00</span>
                     <p>MINUTOS</p>
                 </div>
-    
-                <div class="tiempo">
+            
+                <div class="tiempo escalonado delay-5">
                     <span id="segundos">00</span>
                     <p>SEGUNDOS</p>
                 </div>
-    
+            
             </div>
     
-            <p class="contador-frase">
+            <p class="contador-frase escalonado delay-6">
                 Espero compartir contigo este momento tan especial.
             </p>
     
@@ -168,16 +202,19 @@
 <section class="ubicacion-evento">
 
     <div class="ubicacion-contenido">
+        <p class="ubicacion-subtitulo escalonado delay-1">
+            TE ESPERO EN
+        </p>
 
-        <p class="ubicacion-subtitulo">TE ESPERO EN</p>
+        <h2 class="escalonado delay-2">
+            La Monarca
+        </h2>
 
-        <h2>La Monarca</h2>
-
-        <div class="adorno-ubicacion">
+        <div class="adorno-ubicacion escalonado delay-3">
             ✦ &nbsp; ✦ &nbsp; ✦
         </div>
 
-        <div class="datos-evento">
+        <div class="datos-evento escalonado delay-4">
 
             <div class="dato">
                 <span class="icono-evento">◷</span>
@@ -200,7 +237,7 @@
         </div>
 
         <a
-            class="boton-mapa"
+            class="boton-mapa escalonado delay-5"
             href="https://www.google.com/maps/search/?api=1&query=La+Monarca+Funza+La+Punta+Cundinamarca"
             target="_blank"
             rel="noopener noreferrer"
@@ -208,9 +245,77 @@
             VER UBICACIÓN
         </a>
 
-        <p class="ubicacion-frase">
+        <p class="ubicacion-frase escalonado delay-6">
             Será un placer compartir contigo una noche inolvidable.
         </p>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     GALERÍA DE MOMENTOS
+===================================== -->
+
+<section class="galeria">
+
+    <div class="galeria-contenido">
+
+        <p class="galeria-subtitulo">
+            ALGUNOS RECUERDOS
+        </p>
+
+        <h2>Momentos Especiales</h2>
+
+        <div class="adorno-galeria">
+            ✦ &nbsp; ✦ &nbsp; ✦
+        </div>
+
+        <!-- PRIMERA FILA: 2 FOTOS PRINCIPALES -->
+        <div class="galeria-principal">
+
+            <div class="foto-galeria foto-principal-galeria">
+                <img src="assets/img/galeria1.jpg"
+                     alt="Momentos especiales de Thaliana">
+            </div>
+
+            <div class="foto-galeria foto-principal-galeria">
+                <img src="assets/img/galeria3.jpg"
+                     alt="Momentos especiales de Thaliana">
+            </div>
+
+        </div>
+
+
+        <!-- SEGUNDA FILA: 3 FOTOS -->
+        <div class="galeria-secundaria">
+
+            <div class="foto-galeria foto-secundaria-galeria">
+                <img src="assets/img/galeria2.jpg"
+                     alt="Momentos especiales de Thaliana">
+            </div>
+
+            <div class="foto-galeria foto-secundaria-galeria">
+                <img src="assets/img/galeria4.JPG"
+                     alt="Momentos especiales de Thaliana">
+            </div>
+
+            <div class="foto-galeria foto-secundaria-galeria">
+                <img src="assets/img/galeria5.JPG"
+                     alt="Momentos especiales de Thaliana">
+            </div>
+
+        </div>
+
+
+        <p class="galeria-frase">
+            Cada momento guarda una historia,<br>
+            y esta apenas comienza.
+        </p>
+
+        <div class="galeria-final">
+            ✦ &nbsp; ✦ &nbsp; ✦
+        </div>
 
     </div>
 
@@ -224,34 +329,36 @@
 
     <div class="vestimenta-contenido">
 
-        <p class="vestimenta-subtitulo">
+        <p class="vestimenta-subtitulo escalonado delay-1">
             PARA UNA NOCHE ESPECIAL
         </p>
-
-        <h2>Código de Vestimenta</h2>
-
-        <div class="adorno-vestimenta">
+        
+        <h2 class="escalonado delay-2">
+            Código de Vestimenta
+        </h2>
+        
+        <div class="adorno-vestimenta escalonado delay-3">
             ✦ &nbsp; ✦ &nbsp; ✦
         </div>
-
-        <div class="vestimenta-tarjeta">
-
+        
+        <div class="vestimenta-tarjeta escalonado delay-4">
+        
             <div class="icono-vestimenta">
                 ♛
             </div>
-
+        
             <h3>FORMAL</h3>
-
+        
             <div class="linea-vestimenta"></div>
-
+        
             <p>
                 Una noche especial merece<br>
                 un atuendo especial.
             </p>
-
+        
         </div>
-
-        <p class="vestimenta-final">
+        
+        <p class="vestimenta-final escalonado delay-5">
             Viste elegante y prepárate para celebrar.
         </p>
 
@@ -267,31 +374,33 @@
 
     <div class="confirmacion-contenido">
 
-        <p class="confirmacion-subtitulo">
+        <p class="confirmacion-subtitulo escalonado delay-1">
             QUEREMOS COMPARTIR ESTE MOMENTO CONTIGO
         </p>
-
-        <h2>Confirma tu Asistencia</h2>
-
-        <div class="adorno-confirmacion">
+        
+        <h2 class="escalonado delay-2">
+            Confirma tu Asistencia
+        </h2>
+        
+        <div class="adorno-confirmacion escalonado delay-3">
             ✦ &nbsp; ✦ &nbsp; ✦
         </div>
-
-        <p class="confirmacion-mensaje">
+        
+        <p class="confirmacion-mensaje escalonado delay-4">
             Tu presencia hará que esta noche sea aún más especial.
             Por favor, confirma tu asistencia para acompañarnos
             en la celebración de mis XV años.
         </p>
-
+        
         <a
             href="#"
-            class="boton-confirmar"
+            class="boton-confirmar escalonado delay-5"
             id="confirmarWhatsApp"
         >
             CONFIRMAR ASISTENCIA
         </a>
-
-        <p class="confirmacion-nota">
+        
+        <p class="confirmacion-nota escalonado delay-6">
             Esperamos contar con tu presencia.
         </p>
 
@@ -303,33 +412,51 @@
      CIERRE DE LA INVITACIÓN
 ===================================== -->
 
+<!-- =====================================
+     MÚSICA DE FONDO
+===================================== -->
+
+<audio id="musicaFondo" loop preload="auto">
+    <source src="assets/audio/musica.mp3" type="audio/mpeg">
+</audio>
+
+<button id="controlMusica"
+        class="control-musica"
+        aria-label="Pausar o reproducir música">
+    ♫
+</button>
+
 <section class="cierre">
 
     <div class="cierre-contenido">
 
-        <div class="adorno-cierre">
+        <div class="adorno-cierre escalonado delay-1">
             ✦
         </div>
-
-        <p class="cierre-pequeno">
+        
+        <p class="cierre-pequeno escalonado delay-2">
             GRACIAS POR SER
         </p>
-
-        <h2>Parte de mi historia</h2>
-
-        <div class="linea-cierre"></div>
-
-        <h3>Thaliana</h3>
-
-        <p class="cierre-apellido">
+        
+        <h2 class="escalonado delay-3">
+            Parte de mi historia
+        </h2>
+        
+        <div class="linea-cierre escalonado delay-3"></div>
+        
+        <h3 class="escalonado delay-4">
+            Thaliana
+        </h3>
+        
+        <p class="cierre-apellido escalonado delay-4">
             AMADO SANTOYO
         </p>
-
-        <div class="fecha-cierre">
+        
+        <div class="fecha-cierre escalonado delay-5">
             12 &nbsp;·&nbsp; 09 &nbsp;·&nbsp; 2026
         </div>
-
-        <p class="mensaje-cierre">
+        
+        <p class="mensaje-cierre escalonado delay-6">
             Con cariño, los espero para compartir conmigo
             una noche llena de alegría, sueños y momentos inolvidables.
         </p>
@@ -346,7 +473,7 @@
     <script src="assets/js/hero.js"></script>
     <script src="assets/js/countdown.js"></script>
     <script src="assets/js/music.js"></script>
-
+    <script src="assets/js/animations.js"></script>
     <script src="assets/js/app.js"></script>
 
 </body>
