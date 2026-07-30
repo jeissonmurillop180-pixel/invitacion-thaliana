@@ -2210,3 +2210,176 @@ FOTO
     }
 
 }
+
+/* =========================================
+   RESERVA DE COLORES
+   LLUVIA DE SOBRES
+========================================= */
+
+.reserva-colores,
+.lluvia-sobres{
+
+    min-height:75vh;
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:90px 7%;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.28),
+            rgba(0,0,0,.28)
+        ),
+        url("../img/fondo-invitacion.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+
+}
+
+.reserva-contenido,
+.sobres-contenido{
+
+    width:100%;
+    max-width:900px;
+
+    text-align:center;
+
+    padding:65px 45px;
+
+    background:rgba(0,0,0,.45);
+
+    border:1px solid rgba(212,175,55,.55);
+
+    border-radius:25px;
+
+    backdrop-filter:blur(5px);
+
+    box-shadow:
+        0 30px 70px rgba(0,0,0,.45);
+
+}
+
+.texto-reserva,
+.texto-sobres{
+
+    max-width:700px;
+    margin:25px auto;
+
+    color:#f1f1f1;
+
+    line-height:1.9;
+
+    font-size:17px;
+
+}
+
+.colores-reservados{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:35px;
+
+    margin:45px auto;
+
+    flex-wrap:wrap;
+
+}
+
+.color-card{
+
+    width:220px;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    border:1px solid rgba(212,175,55,.45);
+
+    background:rgba(255,255,255,.03);
+
+    backdrop-filter:blur(8px);
+
+    transition:.35s;
+
+}
+
+.color-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 15px 35px rgba(212,175,55,.20);
+
+}
+
+.circulo-color{
+
+    width:72px;
+
+    height:72px;
+
+    border-radius:50%;
+
+    margin:0 auto 20px;
+
+    border:3px solid rgba(255,255,255,.2);
+
+}
+
+.dorado .circulo-color{
+
+    background:#d4af37;
+
+}
+
+.verde .circulo-color{
+
+    background:#1f6d43
+
+}
+
+.color-card h3{
+
+    color:white;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:34px;
+
+    font-weight:500;
+
+}
+
+.icono-sobre{
+
+    font-size:65px;
+
+    color:#d4af37;
+
+    margin-bottom:25px;
+
+}
+
+.gracias,
+.texto-final-reserva{
+
+    margin-top:35px;
+
+    color:#d4af37;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:18px;
+
+    font-style:italic;
+
+}
