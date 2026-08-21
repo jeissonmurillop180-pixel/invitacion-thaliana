@@ -92,7 +92,7 @@ Mi nombre es:
 
 Número de personas que asistirán:
 
-Nos vemos el 12 de septiembre.`;
+Nos vemos el 10 de Octubre.`;
 
         const mensajeCodificado =
             encodeURIComponent(mensaje);
